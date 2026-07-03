@@ -122,7 +122,7 @@ function Services() {
         <Cpu size={28} className="mx-auto text-accent" />
         <p className="mt-4 text-lg font-accent uppercase tracking-wider">Can't decide? Come in and try them all.</p>
         <p className="mt-2 text-sm text-muted-foreground">New games added regularly.</p>
-        <a href="https://wa.me/919876543210" target="_blank" rel="noreferrer" className="mt-6 inline-flex items-center gap-2 rounded-md bg-gradient-pink px-6 py-3 font-accent font-bold uppercase tracking-wider text-white shadow-neon-pink hover:scale-105 transition">
+        <a href="https://wa.me/9179063121118" target="_blank" rel="noreferrer" className="mt-6 inline-flex items-center gap-2 rounded-md bg-gradient-pink px-6 py-3 font-accent font-bold uppercase tracking-wider text-white shadow-neon-pink hover:scale-105 transition">
           Ask What's Available Today
         </a>
       </div>
