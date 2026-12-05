@@ -89,7 +89,7 @@ function Home() {
               <span className="block mt-1 font-accent uppercase tracking-wider text-accent">PS5 • PS4 • PC • VR — All Under One Roof</span>
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
-              <a href="https://wa.me/919876543210" target="_blank" rel="noreferrer" className="group inline-flex items-center gap-2 rounded-md bg-gradient-pink px-7 py-4 font-accent font-bold uppercase tracking-wider text-white shadow-neon-pink hover:scale-105 transition">
+              <a href="https://wa.me/917906312118" target="_blank" rel="noreferrer" className="group inline-flex items-center gap-2 rounded-md bg-gradient-pink px-7 py-4 font-accent font-bold uppercase tracking-wider text-white shadow-neon-pink hover:scale-105 transition">
                 Book Your Slot <ArrowRight size={18} className="group-hover:translate-x-1 transition" />
               </a>
               <Link to="/services" className="inline-flex items-center gap-2 rounded-md glass-card px-7 py-4 font-accent font-bold uppercase tracking-wider text-foreground hover:shadow-neon-blue transition">
@@ -228,7 +228,7 @@ function Home() {
           <div className="relative">
             <h2 className="font-display text-5xl sm:text-7xl font-black uppercase text-glow">Ready to Play?</h2>
             <p className="mt-4 text-lg text-muted-foreground">Your next gaming session is one click away.</p>
-            <a href="https://wa.me/919876543210" target="_blank" rel="noreferrer" className="mt-8 inline-flex items-center gap-3 rounded-md bg-gradient-pink px-8 py-4 font-accent font-bold uppercase tracking-wider text-white shadow-neon-pink hover:scale-105 transition">
+            <a href="https://wa.me/917906312118" target="_blank" rel="noreferrer" className="mt-8 inline-flex items-center gap-3 rounded-md bg-gradient-pink px-8 py-4 font-accent font-bold uppercase tracking-wider text-white shadow-neon-pink hover:scale-105 transition">
               WhatsApp Us to Book <ArrowRight size={18} />
             </a>
           </div>
